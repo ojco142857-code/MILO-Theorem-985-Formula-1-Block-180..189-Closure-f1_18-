@@ -1,0 +1,33 @@
+VERIFICACION FORMAL EN LEAN 4.36.0 + MATHLIB — TEOREMA #985 DE MILO
+=====================================================================
+
+Proyecto: MILO — Cuadrados Magicos 3x3 de Cuadrados Perfectos (9/9)
+Autor: Guillermo Antonio Rojas Aviles (Honda, Tolima, Colombia)
+Fecha local (Honda, Tolima): 2026-12-22
+Identificador oficial: Teorema #985 (`CuadradosMagicos3x3.Nivel3.Seccion8_55.CierreAislado6M.f1_18`)
+Fuente en repositorio MILO: FORMAL_N3/CierreAislado6M_8_55.lean (linea 222, Seccion 8.55)
+
+1. ARCHIVOS LEAN 4 CERTIFICADOS
+   - Extracto puro: Teorema985BloqueF1_18.lean
+   - Objetivo Lake estructural: Teorema985BloqueF1_18Verificado.lean
+   - Toolchain: leanprover/lean4:v4.36.0
+   - Compilacion en serie: LEAN_NUM_THREADS=1, -j 1, LEAN_ACTIVOS=0
+
+2. RESULTADO DE COMPILACION Y AUDITORIA
+   - EXIT_CODE_1 (Teorema985BloqueF1_18.lean): 0
+   - EXIT_CODE_2 (Teorema985BloqueF1_18Verificado.lean): 0
+   - Errores: 0
+   - Advertencias: 0
+   - sorry / sorryAx: 0
+   - native_decide: 0
+   - Axiomas detectados (#print axioms): ver verificacion_lean_registro.txt
+     (exclusivamente axiomas estandar de Lean 4: propext, Classical.choice, Quot.sound o 0 axiomas)
+
+3. VERIFICACION INDEPENDIENTE EN ARITMETICA EXACTA (SYMPY 1.14.0)
+   - Script: PRUEBAS/verificar_teorema_985_sympy.py
+   - Resultado: ALL_OK (2543 pares activos en j=180..189; 2538 caen en pasaQR6M; 4 en pasaFiltrosN854;
+     unico superviviente local j=186, g=111325, K=36895, N*=5201825 descartado por gcd=25)
+
+4. ALCANCE HONESTO
+   Cierra incondicionalmente el bloque j in 180..189 de Formula 1 en 1 <= N* <= 6034536 del
+   punto aislado k1 = t = m0 = 1. No cierra por si solo N* >= 6034553, N3 ni 9/9 para omega(E) >= 4.
